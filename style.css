@@ -1,0 +1,208 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.header {
+    position: relative;
+    overflow: hidden;
+    padding: 40px 30px;
+    background: linear-gradient(135deg, #e94560 0%, #c41e3a 100%);
+    color: white;
+    text-align: center;
+}
+
+.header::before {
+    content: "🎬";
+    position: absolute;
+    top: -40px;
+    right: -30px;
+    font-size: 200px;
+    opacity: 0.1;
+}
+
+.header h1 {
+    margin: 0 0 10px 0;
+    font-size: 40px;
+}
+
+.header p {
+    margin: 0;
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.form-content {
+    padding: 40px;
+}
+
+.info {
+    margin: 0 0 20px 0;
+    padding: 15px;
+    background-color: #fff3cd;
+    border-left: 4px solid #ffc107;
+    border-radius: 8px;
+    color: #856404;
+    font-size: 14px;
+}
+
+.section {
+    margin-bottom: 35px;
+    padding: 25px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    border-left: 5px solid #e94560;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.section h2 {
+    margin: 0 0 20px 0;
+    color: #1a1a2e;
+    font-size: 22px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    color: #2c3e50;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: white;
+    font-size: 15px;
+}
+
+textarea {
+    font-family: inherit;
+}
+
+fieldset {
+    margin: 0;
+    padding: 20px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+}
+
+legend {
+    margin-bottom: 10px;
+    padding: 0 15px;
+    color: #e94560;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.choice {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    padding: 13px 10px;
+    background-color: white;
+    border-radius: 6px;
+}
+
+.choice:last-child {
+    margin-bottom: 0;
+}
+
+.choice input {
+    width: 20px;
+    height: 20px;
+    margin: 0 10px 0 0;
+    accent-color: #e94560;
+}
+
+.choice label {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.range-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.range-row input {
+    flex: 1;
+    padding: 0;
+    border: none;
+    accent-color: #e94560;
+}
+
+.badge {
+    min-width: 20px;
+    padding: 8px 20px;
+    background-color: #e94560;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+input[type="color"] {
+    width: 100px;
+    height: 50px;
+    padding: 4px;
+}
+
+input[type="file"] {
+    width: auto;
+    padding: 10px;
+    border: 2px dashed #e0e0e0;
+    background-color: #fafafa;
+    font-size: 13px;
+}
+
+.note {
+    margin: 0 0 25px 0;
+    color: #666666;
+    font-size: 13px;
+}
+
+.submit-zone {
+    margin-top: 10px;
+    text-align: center;
+}
+
+.btn-submit {
+    width: auto;
+    padding: 18px 50px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #e94560 0%, #c41e3a 100%);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 0 10px 30px rgba(233, 69, 96, 0.4);
+}
